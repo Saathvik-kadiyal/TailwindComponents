@@ -1,9 +1,10 @@
 import Hero from "@/components/Hero";
-import Image from "next/image";
+import Navbar from "@/components/Navbar";
 
 export default function Home() {
   return (
-    <div className="bg-neutral-900 h-screen justify-center flex">
+    <div className="flex flex-col justify-center w-full">
+      <Navbar/>
       <Hero/>
     </div>
   );
